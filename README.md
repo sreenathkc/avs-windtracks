@@ -1,8 +1,8 @@
-# AVS wind tracks not yet in the online index
+# Wind track finder
 
-Wind-effect track files shared in the AVS Forum thread
+Search every wind-effect track: the online wind-track index used by HTFanControl-style apps, plus every track shared in the AVS Forum thread
 [4D Theater Wind Effect DIY](https://www.avsforum.com/threads/4d-theater-wind-effect-diy-home-theater-project.3152346/)
-that are not (yet) in the online wind-track index used by HTFanControl-style apps.
+(marked "AVS only" when not in the index yet).
 
 Live page: https://sreenathkc.github.io/avs-windtracks/
 
